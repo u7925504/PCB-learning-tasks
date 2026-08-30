@@ -1,0 +1,5 @@
+Requirements:
+555 timer
+output 1hz
+output terminals and indicator LED.
+
